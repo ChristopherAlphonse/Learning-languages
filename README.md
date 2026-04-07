@@ -5,6 +5,7 @@ A comprehensive repository for learning multiple programming languages through D
 ## Repository Structure
 
 ### [Python/](Python/)
+
 - **DSA/** - Data Structures and Algorithms
   - Arrays, Graphs, Hashtables, Linked Lists, Stacks & Queues, Trees
   - Dynamic Programming, Recursion, Sorting, Traversals
@@ -13,6 +14,7 @@ A comprehensive repository for learning multiple programming languages through D
 - **Python-master/** - Main Python project files
 
 ### [Java/](Java/)
+
 - **Java-Foundation-main/** - Java fundamentals and coding challenges
   - BFS algorithms, Leetcode problems, Cracking the Code exercises
   - Foundation concepts and data structure implementations
@@ -20,6 +22,7 @@ A comprehensive repository for learning multiple programming languages through D
   - Game logic and assets implementation
 
 ### [Javascript/](Javascript/)
+
 - **leetcode/** - LeetCode JavaScript solutions
   - 3Sum, Two Sum, Find Min, Max Profit problems
 - **Linked List/** - Linked List implementations and documentation
@@ -33,12 +36,14 @@ A comprehensive repository for learning multiple programming languages through D
 - **IEE 754/** - IEEE 754 floating-point representation
 
 ### [Go/](go/)
+
 - Basic Go learning materials
 - hello.go - Getting started with Go
 
 ## Purpose
 
 This repository serves as a learning chronicle for:
+
 - Mastering core data structures and algorithms
 - Solving competitive programming problems
 - Understanding language-specific paradigms
