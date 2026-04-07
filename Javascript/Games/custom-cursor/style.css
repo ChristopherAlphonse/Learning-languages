@@ -1,0 +1,7 @@
+body {
+  background-color: #4a77f4;
+}
+
+.sword {
+  cursor: url("sword.png"), auto;
+}
