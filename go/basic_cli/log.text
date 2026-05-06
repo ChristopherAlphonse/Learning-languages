@@ -1,0 +1,12 @@
+
+2026-05-05 18:42:11.238 [INFO]  [orca-api] Server started successfully on port 8080 in production mode
+2026-05-05 18:43:02.901 [INFO]  [github-monitor] New GitHub issue detected | repo=company/invoice-platform issue_id=1842 label=orca
+2026-05-05 18:43:05.114 [DEBUG] [task-orchestrator] Validating issue before assigning OpenCode agent | issue_id=1842 checks=label_exists,branch_protection,agent_available
+2026-05-05 18:43:07.552 [INFO]  [task-orchestrator] Created new OpenCode agent instance | issue_id=1842 agent_id=opencode-agent-7f91c2 workspace=/workspaces/orca/tasks/1842
+2026-05-05 18:44:19.880 [WARN]  [policy-engine] Restricted action blocked | agent_id=opencode-agent-7f91c2 blocked_command="git push origin main" reason="agents_cannot_push_to_main"
+2026-05-05 18:45:03.443 [INFO]  [github-service] Feature branch created | issue_id=1842 branch=orca/issue-1842-add-contact-validation base_branch=main
+2026-05-05 18:49:26.719 [ERROR] [opencode-runner] Agent task failed while running tests | issue_id=1842 agent_id=opencode-agent-7f91c2 error="npm test exited with code 1" failed_test="ContactForm validates required email field"
+2026-05-05 18:50:14.006 [INFO]  [opencode-runner] Test suite completed successfully after retry | issue_id=1842 agent_id=opencode-agent-7f91c2 total_tests=128 passed=128 failed=0
+2026-05-05 18:51:41.337 [INFO]  [github-service] Pull request created | issue_id=1842 pr_number=317 url=https://github.com/company/invoice-platform/pull/317
+2026-05-05 18:52:09.774 [INFO]  [grafana-service] Dashboard link generated | issue_id=1842 dashboard_url=https://grafana.example.com/d/orca-task-monitoring?var-issue=1842
+
